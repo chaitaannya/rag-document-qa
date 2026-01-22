@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# env / secrets
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# virtual envs (if you create later)
+.venv/
+venv/
+
+# vector DB / generated stores
+faiss_store/
+vector_store/
+
+# lock / local tool files (optional)
+uv.lock
